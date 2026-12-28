@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Política de Privacidade do aplicativo Xsocial — bem-estar digital, foco e bloqueio de redes sociais." />
+  <meta name="theme-color" content="#000000" />
+  <title>Política de Privacidade — Xsocial</title>
+  <style>
+    :root {
+      --bg: #000000;
+      --surface: #0e0f0f;
+      --surface-subtle: #141715;
+      --border: #1e2220;
+      --border-strong: #272d2a;
+      --text: #f3f6f4;
+      --text-secondary: #b4beb8;
+      --text-muted: #7f8a84;
+      --primary: #00ff73;
+      --primary-text: #00ff73;
+      --primary-soft: rgba(0, 255, 115, 0.08);
+      --primary-border: rgba(0, 255, 115, 0.28);
+      --amber: #ff9a1f;
+      --amber-soft: rgba(255, 138, 0, 0.09);
+      --amber-border: rgba(255, 138, 0, 0.32);
+      --shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f4f6f5;
+        --surface: #ffffff;
+        --surface-subtle: #eef2f0;
+        --border: #dce3df;
+        --border-strong: #c8d2cd;
+        --text: #0e1411;
+        --text-secondary: #3c4741;
+        --text-muted: #5d6862;
+        --primary: #00c85b;
+        --primary-text: #007f38;
+        --primary-soft: rgba(0, 184, 83, 0.09);
+        --primary-border: rgba(0, 160, 72, 0.3);
+        --amber: #b85d00;
+        --amber-soft: rgba(230, 115, 0, 0.08);
+        --amber-border: rgba(230, 115, 0, 0.3);
+        --shadow: 0 12px 32px rgba(14, 20, 17, 0.06);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+      padding: 28px 16px 64px;
+    }
+
+    .ambient {
+      position: fixed;
+      inset: 0 0 auto 0;
+      height: 280px;
+      pointer-events: none;
+      background: radial-gradient(ellipse 65% 100% at 50% -15%, rgba(0, 255, 115, 0.11), transparent 70%);
+      z-index: 0;
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    header.hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 2px solid var(--primary);
+      border-radius: 22px;
+      padding: 32px 28px;
+      margin-bottom: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .brand-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .monogram {
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--primary-border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 16px;
+      letter-spacing: -0.5px;
+      color: var(--text);
+    }
+
+    .brand-name {
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: -0.2px;
+    }
+
+    .brand-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--primary-soft);
+      border: 1px solid var(--primary-border);
+      color: var(--primary-text);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+    }
+
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--primary);
+    }
+
+    h1 {
+      font-size: clamp(26px, 5vw, 36px);
+      font-weight: 900;
+      letter-spacing: -0.8px;
+      line-height: 1.15;
+      margin-bottom: 12px;
+    }
+
+    .lead {
+      color: var(--text-secondary);
+      font-size: 15.5px;
+      max-width: 70ch;
+      margin-bottom: 18px;
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      font-size: 13px;
+      color: var(--text-muted);
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+
+    .meta strong {
+      color: var(--text-secondary);
+    }
+
+    nav.toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px 22px;
+      margin-bottom: 22px;
+    }
+
+    .toc-title {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+
+    .toc-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 6px 16px;
+      list-style: none;
+    }
+
+    .toc-list a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 500;
+      transition: color 0.15s ease;
+    }
+
+    .toc-list a:hover {
+      color: var(--primary-text);
+    }
+
+    main section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 26px;
+      margin-bottom: 16px;
+      scroll-margin-top: 20px;
+    }
+
+    h2 {
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: -0.35px;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .sec-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 28px;
+      height: 28px;
+      padding: 0 7px;
+      border-radius: 9px;
+      background: var(--primary-soft);
+      border: 1px solid var(--primary-border);
+      color: var(--primary-text);
+      font-size: 12px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    h3 {
+      font-size: 15px;
+      font-weight: 700;
+      margin: 18px 0 8px;
+      color: var(--text);
+    }
+
+    p {
+      color: var(--text-secondary);
+      font-size: 14.5px;
+      margin-bottom: 12px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 14px 20px;
+      color: var(--text-secondary);
+      font-size: 14.5px;
+    }
+
+    li {
+      margin-bottom: 7px;
+    }
+
+    li strong {
+      color: var(--text);
+    }
+
+    a {
+      color: var(--primary-text);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .callout {
+      margin: 14px 0;
+      padding: 15px 17px;
+      border-radius: 14px;
+      background: var(--primary-soft);
+      border: 1px solid var(--primary-border);
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    .callout strong {
+      color: var(--text);
+    }
+
+    .callout-amber {
+      background: var(--amber-soft);
+      border-color: var(--amber-border);
+    }
+
+    .callout-title {
+      font-weight: 800;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      color: var(--primary-text);
+      margin-bottom: 6px;
+    }
+
+    .callout-amber .callout-title {
+      color: var(--amber);
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin: 14px 0;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      text-align: left;
+      min-width: 640px;
+    }
+
+    th, td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    th {
+      background: var(--surface-subtle);
+      color: var(--text);
+      font-weight: 700;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+
+    td {
+      color: var(--text-secondary);
+    }
+
+    .perm-tag {
+      display: inline-block;
+      margin-top: 5px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border-strong);
+      color: var(--text-muted);
+    }
+
+    .perm-tag.req {
+      background: var(--amber-soft);
+      border-color: var(--amber-border);
+      color: var(--amber);
+    }
+
+    .perm-tag.opt {
+      background: var(--primary-soft);
+      border-color: var(--primary-border);
+      color: var(--primary-text);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 26px;
+      padding: 20px 16px 0;
+      color: var(--text-muted);
+      font-size: 13px;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+      margin-bottom: 10px;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 18px 12px 48px;
+      }
+
+      header.hero, main section {
+        padding: 22px 18px;
+      }
+    }
+
+    @media print {
+      body {
+        background: #fff;
+        color: #000;
+        padding: 0;
+      }
+      .ambient, nav.toc {
+        display: none;
+      }
+      header.hero, main section {
+        background: #fff;
+        border: 1px solid #ccc;
+        box-shadow: none;
+        break-inside: avoid;
+      }
+      p, li, td, .lead, .meta {
+        color: #222;
+      }
+      a {
+        color: #000;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+
+  <div class="container">
+    <header class="hero">
+      <div class="brand-row">
+        <div class="brand">
+          <div class="monogram" aria-hidden="true">XS</div>
+          <div>
+            <div class="brand-name">Xsocial</div>
+            <div class="brand-sub">Bem-estar digital e foco • iOS e Android</div>
+          </div>
+        </div>
+        <div class="badge"><span class="dot" aria-hidden="true"></span>Política de Privacidade</div>
+      </div>
+
+      <h1>Política de Privacidade</h1>
+      <p class="lead">
+        Esta Política descreve de forma transparente como o aplicativo <strong>Xsocial</strong> coleta, utiliza, armazena e protege
+        as informações dos usuários, bem como a finalidade exata de cada permissão solicitada no iOS e no Android, em conformidade
+        com a Lei Geral de Proteção de Dados do Brasil (LGPD — Lei nº 13.709/2018), o GDPR (quando aplicável) e as diretrizes
+        da Apple App Store e do Google Play.
+      </p>
+
+      <div class="meta">
+        <span><strong>Última atualização:</strong> 28 de dezembro de 2026</span>
+        <span><strong>Versão do app:</strong> 1.0.0</span>
+        <span><strong>Controlador:</strong> Mateus Gonçalves Rodrigues (Duque de Caxias, RJ, Brasil)</span>
+        <span><strong>Contato:</strong> <a href="mailto:mateus.r2000@gmail.com">mateus.r2000@gmail.com</a></span>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="Sumário">
+      <div class="toc-title">Neste documento</div>
+      <ul class="toc-list">
+        <li><a href="#controlador">1. Controlador e Escopo</a></li>
+        <li><a href="#dados">2. Dados Coletados e Armazenados</a></li>
+        <li><a href="#permissoes">3. Permissões do Aplicativo e Finalidades</a></li>
+        <li><a href="#finalidades">4. Bases Legais e Uso dos Dados</a></li>
+        <li><a href="#pagamentos">5. Assinaturas e Pagamentos</a></li>
+        <li><a href="#compartilhamento">6. Compartilhamento e Terceiros</a></li>
+        <li><a href="#retencao">7. Retenção e Exclusão da Conta</a></li>
+        <li><a href="#seguranca">8. Segurança e Transferência Internacional</a></li>
+        <li><a href="#menores">9. Crianças e Adolescentes</a></li>
+        <li><a href="#direitos">10. Seus Direitos (LGPD / GDPR / CCPA)</a></li>
+        <li><a href="#alteracoes">11. Alterações e Contato</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section id="controlador">
+        <h2><span class="sec-num">1</span>Controlador e Escopo</h2>
+        <p>
+          O responsável pelo tratamento dos dados pessoais relacionados ao aplicativo <strong>Xsocial</strong> e aos seus servidores
+          oficiais é <strong>Mateus Gonçalves Rodrigues</strong>, desenvolvedor independente residente em Duque de Caxias, Rio de
+          Janeiro, Brasil.
+        </p>
+        <p>
+          Esta Política se aplica ao uso do Xsocial em dispositivos iOS (16.4 ou superior) e Android, abrangendo contas de usuário,
+          recursos de bloqueio de foco, sincronização de ofensiva e assinaturas <strong>XSocial Pro</strong>. Ao criar uma conta ou
+          utilizar o aplicativo, você declara estar ciente desta Política.
+        </p>
+      </section>
+
+      <section id="dados">
+        <h2><span class="sec-num">2</span>Dados Coletados e Armazenados</h2>
+        <p>
+          Coletamos apenas os dados estritamente necessários para autenticar sua conta, aplicar os bloqueios escolhidos por você,
+          registrar sua ofensiva e validar assinaturas. Os dados se dividem entre informações enviadas aos nossos servidores seguros
+          e preferências salvas localmente no seu dispositivo.
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Categoria</th>
+                <th>Quais dados</th>
+                <th>Onde fica e finalidade</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Cadastro e Conta</strong></td>
+                <td>Nome, endereço de e-mail, senha (protegida por hash criptográfico), código temporário de 6 dígitos para recuperação de senha e token de sessão.</td>
+                <td>Armazenado nos servidores do Xsocial e token mantido no cofre criptografado do aparelho para manter seu login ativo.</td>
+              </tr>
+              <tr>
+                <td><strong>Foto de Perfil</strong></td>
+                <td>Imagem escolhida manualmente por você na galeria do celular.</td>
+                <td>Enviada aos servidores do Xsocial apenas quando você decide inserir ou atualizar sua foto de perfil.</td>
+              </tr>
+              <tr>
+                <td><strong>Estatísticas de Bloqueio e Ofensiva</strong></td>
+                <td>Total de bloqueios concluídos, minutos totais bloqueados, duração do maior foco, data/hora do último bloqueio, histórico recente (duração, quantidade de apps e identificador anti-duplicidade) e horário de término do Modo Estrito.</td>
+                <td>Mantido em cache local no aparelho e sincronizado com sua conta nos servidores do Xsocial quando há internet.</td>
+              </tr>
+              <tr>
+                <td><strong>Assinaturas (XSocial Pro)</strong></td>
+                <td>Plano contratado (mensal, trimestral, semestral ou anual), plataforma (iOS ou Android), comprovante/identificador técnico da transação e status de renovação ou expiração.</td>
+                <td>Validado junto à Apple App Store ou ao Google Play e vinculado à sua conta nos servidores do Xsocial.</td>
+              </tr>
+              <tr>
+                <td><strong>Preferências Locais</strong></td>
+                <td>Tema claro ou escuro, idioma selecionado ou detectado, lista local de aplicativos selecionados para bloqueio e fila temporária offline de sincronização.</td>
+                <td>Armazenado exclusivamente no próprio dispositivo; não compartilhado com terceiros.</td>
+              </tr>
+              <tr>
+                <td><strong>Registros Técnicos</strong></td>
+                <td>Logs essenciais de requisições (data/hora, status de resposta, endereço IP técnico e registros de erro).</td>
+                <td>Utilizados exclusivamente para segurança, estabilidade e prevenção de falhas ou abusos.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout">
+          <div class="callout-title">O que o Xsocial não coleta nem vende</div>
+          Não coletamos números de cartão de crédito ou dados bancários, não lemos mensagens privadas ou publicações em redes sociais,
+          não gravamos áudio nem vídeo, não coletamos localização por GPS, <strong>não vendemos dados pessoais</strong> e não exibimos
+          anúncios comportamentais nem realizamos rastreamento entre aplicativos de terceiros.
+        </div>
+      </section>
+
+      <section id="permissoes">
+        <h2><span class="sec-num">3</span>Permissões do Aplicativo e Finalidades</h2>
+        <p>
+          O Xsocial solicita apenas as permissões necessárias para entregar cada recurso solicitado por você. Abaixo detalhamos
+          o que cada permissão faz, por que ela é usada, quando é pedida e o que ela <strong>não</strong> acessa:
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Permissão / Recurso</th>
+                <th>Para que serve no Xsocial</th>
+                <th>O que acessa / O que não acessa</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <strong>Galeria de Fotos</strong><br />
+                  (iOS e Android)<br />
+                  <span class="perm-tag opt">Opcional</span>
+                </td>
+                <td>Permitir que você escolha uma imagem da sua galeria para <strong>inserir ou atualizar a foto de perfil</strong> da sua conta.</td>
+                <td>Acessa exclusivamente a foto selecionada manualmente por você no seletor do sistema. Não lê outras imagens, não acessa metadados de localização e não consulta a galeria em segundo plano.</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>Notificações</strong><br />
+                  (iOS e Android)<br />
+                  <span class="perm-tag opt">Opcional</span>
+                </td>
+                <td>Enviar mensagens e alertas avisando sobre <strong>seus bloqueios e o Modo Estrito</strong> — como confirmação de encerramento, lembretes de foco e aviso de desbloqueio automático quando o prazo termina.</td>
+                <td>Apenas exibe notificações enviadas pelo próprio Xsocial. Não lê notificações de outros aplicativos. Pode ser ativada ou desativada a qualquer momento nos ajustes do aparelho.</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>Tempo de Tela / Family Controls</strong><br />
+                  (iOS)<br />
+                  <span class="perm-tag req">Para bloquear no iOS</span>
+                </td>
+                <td>Aplicar e manter o <strong>bloqueio nativo</strong> nos aplicativos e redes sociais escolhidos por você, inclusive com o Xsocial fechado, liberando tudo automaticamente ao final do tempo programado.</td>
+                <td>Usa os recursos oficiais da Apple (<em>Family Controls</em> e extensão nativa de monitoramento de atividade). Os identificadores opacos dos apps selecionados ficam localmente em um grupo privado do próprio app; seu histórico detalhado de uso não é enviado para nossos servidores.</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>Serviço de Acessibilidade</strong><br />
+                  (Android)<br />
+                  <span class="perm-tag req">Para bloquear no Android</span>
+                </td>
+                <td>Detectar quando uma rede social selecionada ou seção restrita (como vídeos curtos / explorar) é aberta durante um bloqueio ou Modo Estrito ativo, para <strong>aplicar o bloqueio configurado por você</strong>.</td>
+                <td>Não lê, não grava e não envia senhas, mensagens, textos digitados, dados financeiros ou capturas de tela. Exige leitura de aviso dentro do app e ativação manual pelo usuário nas configurações do Android.</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>Idioma e Região do Sistema</strong><br />
+                  (iOS e Android)<br />
+                  <span class="perm-tag">Automática • Local</span>
+                </td>
+                <td>Detectar o idioma do aparelho para exibir automaticamente textos, números e unidades de tempo no idioma compatível mais adequado.</td>
+                <td>Lê apenas o código de idioma/região localmente no celular. Não coleta localização GPS nem rastreia deslocamentos.</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>Armazenamento Seguro e Cache Local</strong><br />
+                  (iOS e Android)<br />
+                  <span class="perm-tag">Automática • Local</span>
+                </td>
+                <td>Proteger sua sessão de login no cofre criptografado do sistema e salvar preferências como tema claro/escuro, idioma, apps selecionados e fila offline da ofensiva.</td>
+                <td>Restrito exclusivamente à área privada do Xsocial. Não acessa arquivos pessoais, documentos ou dados de outros aplicativos.</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>Acesso à Internet</strong><br />
+                  (iOS e Android)<br />
+                  <span class="perm-tag">Essencial</span>
+                </td>
+                <td>Permitir login, cadastro, recuperação de senha por código de 6 dígitos, envio da foto de perfil quando escolhida, sincronização da ofensiva e validação de assinaturas.</td>
+                <td>Utiliza exclusivamente conexões criptografadas (HTTPS/TLS) com os servidores do Xsocial e com os serviços oficiais da Apple e do Google.</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>Compras no App / Assinaturas</strong><br />
+                  (Apple App Store / Google Play)<br />
+                  <span class="perm-tag opt">Ao assinar o Pro</span>
+                </td>
+                <td>Exibir valores na moeda local, processar compras, restaurar assinaturas e liberar os recursos do plano <strong>XSocial Pro</strong>.</td>
+                <td>Gerenciado integralmente pela Apple ou pelo Google. O Xsocial nunca tem acesso ao número do seu cartão ou conta bancária — apenas ao comprovante técnico da assinatura.</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>Navegador Interno</strong><br />
+                  (iOS e Android)<br />
+                  <span class="perm-tag opt">Sob demanda</span>
+                </td>
+                <td>Abrir links informativos e legais (como esta Política de Privacidade e os Termos de Uso) dentro do próprio aplicativo, para leitura confortável.</td>
+                <td>Não monitora sites que você visita fora do app nem coleta histórico de navegação ou cookies externos.</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>Compartilhamento do Sistema</strong><br />
+                  (iOS e Android)<br />
+                  <span class="perm-tag opt">Sob demanda</span>
+                </td>
+                <td>Abrir o menu nativo do celular para compartilhar um conteúdo ou registro apenas quando você tocar explicitamente na opção de compartilhar.</td>
+                <td>Não compartilha dados automaticamente e não acessa sua agenda ou lista de contatos.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout callout-amber">
+          <div class="callout-title">Divulgação Específica — Serviço de Acessibilidade (Android)</div>
+          Em conformidade com as políticas do Google Play, declaramos expressamente que o uso da API <code>AccessibilityService</code>
+          no Android destina-se <strong>exclusivamente</strong> à funcionalidade central de bem-estar digital do Xsocial: reconhecer
+          quando o usuário abre um aplicativo ou seção social previamente marcada para bloqueio durante uma sessão ativa e impedir
+          ou redirecionar o acesso conforme escolhido pelo próprio usuário.<br /><br />
+          O Serviço de Acessibilidade <strong>não</strong> coleta nem transmite dados pessoais ou sensíveis, <strong>não</strong>
+          altera configurações do dispositivo sem consentimento, <strong>não</strong> realiza gravação de áudio/chamadas,
+          <strong>não</strong> contorna controles de privacidade do Android e <strong>não</strong> impede que o usuário desative
+          o serviço ou desinstale o aplicativo nas configurações nativas do sistema. Antes de ativá-lo, o usuário recebe um aviso
+          em destaque dentro do próprio aplicativo.
+        </div>
+
+        <div class="callout">
+          <div class="callout-title">Divulgação Específica — Tempo de Tela / Family Controls (iOS)</div>
+          No iPhone, o Xsocial emprega as APIs oficiais da Apple de Tempo de Tela (<em>Family Controls</em> e monitoramento de
+          atividade agendada) exclusivamente para aplicar e remover automaticamente os bloqueios autorizados pelo usuário. Os tokens
+          técnicos gerados pelo iOS são processados <strong>localmente no dispositivo</strong> e nunca revelam aos servidores do
+          Xsocial quais outros aplicativos você instala ou utiliza fora das regras de bloqueio.
+        </div>
+
+        <h3>Permissões que o Xsocial NÃO solicita</h3>
+        <ul>
+          <li>Câmera (não tiramos fotos nem gravamos vídeos);</li>
+          <li>Microfone ou gravação de áudio;</li>
+          <li>Localização por GPS (precisa ou aproximada);</li>
+          <li>Lista de contatos, SMS, registro de chamadas ou calendário;</li>
+          <li>Rastreamento entre aplicativos de terceiros para publicidade (não utilizamos identificadores de anúncios).</li>
+        </ul>
+      </section>
+
+      <section id="finalidades">
+        <h2><span class="sec-num">4</span>Bases Legais e Uso dos Dados</h2>
+        <p>Tratamos os dados pessoais com base nas hipóteses previstas no art. 7º da LGPD (e equivalentes do art. 6º do GDPR):</p>
+        <ul>
+          <li><strong>Execução de contrato:</strong> criar e autenticar sua conta, aplicar bloqueios e o Modo Estrito, sincronizar ofensiva e patentes e gerenciar benefícios do plano XSocial Pro.</li>
+          <li><strong>Consentimento:</strong> inserção opcional de foto de perfil, recebimento de notificações e ativação das permissões nativas (Tempo de Tela no iOS ou Acessibilidade no Android).</li>
+          <li><strong>Legítimo interesse:</strong> garantir estabilidade técnica, corrigir erros e prevenir fraudes ou abusos na validação de assinaturas e no uso dos servidores.</li>
+          <li><strong>Obrigação legal ou regulatória:</strong> cumprir exigências legais, fiscais ou ordens judiciais válidas.</li>
+        </ul>
+      </section>
+
+      <section id="pagamentos">
+        <h2><span class="sec-num">5</span>Assinaturas e Pagamentos</h2>
+        <p>
+          As assinaturas do plano <strong>XSocial Pro</strong> (mensal, trimestral, semestral e anual) são cobradas e gerenciadas
+          diretamente pela <strong>Apple App Store</strong> (no iOS) e pelo <strong>Google Play</strong> (no Android).
+        </p>
+        <p>
+          O Xsocial não recebe nem armazena dados de cartão ou informações bancárias. Recebemos apenas informações técnicas do
+          recibo/transação enviadas pelas próprias lojas para confirmar ativação, renovação, período de carência, cancelamento ou
+          expiração da assinatura.
+        </p>
+        <p>
+          Consulte também as políticas de privacidade da
+          <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple</a> e do
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google</a>.
+        </p>
+      </section>
+
+      <section id="compartilhamento">
+        <h2><span class="sec-num">6</span>Compartilhamento e Terceiros</h2>
+        <p>Não vendemos, alugamos ou comercializamos seus dados. Os dados são compartilhados apenas no limite necessário para operar o app:</p>
+        <ul>
+          <li><strong>Hospedagem e segurança de rede:</strong> provedores de infraestrutura em nuvem que mantêm os servidores e o banco de dados do Xsocial protegidos.</li>
+          <li><strong>Apple e Google:</strong> validação criptográfica de recibos e atualizações de status de assinaturas.</li>
+          <li><strong>Provedor de e-mail transacional:</strong> usado exclusivamente para entregar códigos temporários de 6 dígitos na recuperação de senha e mensagens essenciais de suporte/conta.</li>
+          <li><strong>Autoridades competentes:</strong> apenas mediante obrigação legal ou ordem judicial válida.</li>
+        </ul>
+      </section>
+
+      <section id="retencao">
+        <h2><span class="sec-num">7</span>Retenção e Exclusão da Conta</h2>
+        <p>
+          Os dados de conta, foto de perfil e histórico de ofensiva são mantidos enquanto sua conta estiver ativa. Códigos de
+          recuperação de senha expiram automaticamente após seu prazo de validade ou após o uso.
+        </p>
+
+        <h3>Como excluir sua conta e seus dados</h3>
+        <ul>
+          <li><strong>Pelo próprio aplicativo:</strong> acesse <em>Configurações → Excluir conta</em>, confirme sua senha e toque em excluir. A exclusão é definitiva, remove sua conta e histórico sincronizado dos servidores e limpa os dados locais armazenados no dispositivo.</li>
+          <li><strong>Por e-mail (mesmo se você não tiver acesso ao app):</strong> envie uma solicitação usando o e-mail cadastrado para <a href="mailto:mateus.r2000@gmail.com">mateus.r2000@gmail.com</a> com o assunto <em>“Exclusão de conta — Xsocial”</em>. Concluímos o atendimento em até 15 dias após a confirmação de titularidade.</li>
+        </ul>
+
+        <p>
+          <strong>Importante:</strong> excluir sua conta no Xsocial <strong>não cancela automaticamente</strong> uma assinatura ativa
+          na Apple App Store ou no Google Play — o cancelamento deve ser feito nas configurações de assinaturas da respectiva loja.
+          Registros estritamente exigidos por lei, prevenção a fraude ou obrigação fiscal podem ser preservados pelo prazo legal aplicável,
+          sem uso para outras finalidades.
+        </p>
+      </section>
+
+      <section id="seguranca">
+        <h2><span class="sec-num">8</span>Segurança e Transferência Internacional</h2>
+        <p>
+          Aplicamos boas práticas de segurança, incluindo criptografia em trânsito (HTTPS/TLS), armazenamento seguro de senhas com
+          hash, cofre criptografado para tokens de sessão no aparelho e controle restrito de acesso ao banco de dados. Como nenhum
+          serviço conectado à internet é totalmente imune a falhas, caso ocorra incidente relevante de segurança com dados pessoais,
+          tomaremos as medidas de correção e notificação previstas na legislação aplicável.
+        </p>
+        <p>
+          Por utilizarmos infraestrutura em nuvem e serviços oficiais da Apple e do Google, determinados dados podem ser processados
+          fora do Brasil, sempre sob provedores que adotam padrões compatíveis de segurança e proteção de dados.
+        </p>
+      </section>
+
+      <section id="menores">
+        <h2><span class="sec-num">9</span>Crianças e Adolescentes</h2>
+        <p>
+          O Xsocial não é direcionado a crianças menores de 13 anos (ou idade mínima superior definida pela legislação local, como
+          em determinados países da União Europeia). Não coletamos intencionalmente dados de crianças sem autorização dos pais ou
+          responsáveis legais. Caso identifique um cadastro indevido, avise pelo e-mail
+          <a href="mailto:mateus.r2000@gmail.com">mateus.r2000@gmail.com</a> para exclusão imediata.
+        </p>
+      </section>
+
+      <section id="direitos">
+        <h2><span class="sec-num">10</span>Seus Direitos (LGPD / GDPR / CCPA)</h2>
+        <p>Dependendo da legislação aplicável ao seu local de residência, você pode solicitar:</p>
+        <ul>
+          <li>Confirmação do tratamento e acesso aos seus dados pessoais;</li>
+          <li>Correção de informações incompletas, inexatas ou desatualizadas;</li>
+          <li>Anonimização, bloqueio ou eliminação de dados desnecessários ou excessivos;</li>
+          <li>Portabilidade dos dados, quando aplicável e regulamentado;</li>
+          <li>Exclusão da conta e dos dados tratados com base em consentimento (no app ou por e-mail);</li>
+          <li>Informações sobre compartilhamento e revogação de consentimento (incluindo remoção de permissões nos ajustes do celular);</li>
+          <li>Para residentes da Califórnia (CCPA/CPRA): confirmação de que não vendemos nem compartilhamos informações pessoais para publicidade comportamental cruzada.</li>
+        </ul>
+        <p>
+          Solicitações podem ser enviadas a <a href="mailto:mateus.r2000@gmail.com">mateus.r2000@gmail.com</a>. No Brasil, você
+          também pode acionar a Autoridade Nacional de Proteção de Dados (ANPD).
+        </p>
+      </section>
+
+      <section id="alteracoes">
+        <h2><span class="sec-num">11</span>Alterações e Contato</h2>
+        <p>
+          Esta Política pode ser atualizada periodicamente para acompanhar novos recursos, mudanças técnicas ou exigências legais
+          e das lojas. Atualizações relevantes serão indicadas pela data no topo desta página e, quando apropriado, comunicadas
+          dentro do aplicativo.
+        </p>
+        <p>
+          Contato para privacidade e proteção de dados: <strong>Mateus Gonçalves Rodrigues</strong> —
+          <a href="mailto:mateus.r2000@gmail.com">mateus.r2000@gmail.com</a> (Duque de Caxias, RJ, Brasil).
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-links">
+        <a href="mailto:mateus.r2000@gmail.com">Suporte</a>
+      </div>
+      <p>© 2026 Xsocial • Todos os direitos reservados.</p>
+    </footer>
+  </div>
+</body>
+</html>
